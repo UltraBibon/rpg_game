@@ -1,0 +1,709 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.7f1 (696ec25a53d1) revision 6909634'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 8101 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" at "2026-02-18T08:03:09.9923252Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-02-18T08:03:09Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker9
+-projectPath
+D:/Projects/NEWRPG
+-logFile
+Logs/AssetImportWorker9.log
+-srvPort
+53329
+-licensingIpc
+LicenseClient-lEs7G-RmNHOzUrQG83ZyQ
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Projects/NEWRPG
+D:/Projects/NEWRPG
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [3948]  Target information:
+
+Player connection [3948]  * "[IP] 10.112.15.7 [Port] 0 [Flags] 2 [Guid] 2199033337 [EditorId] 2199033337 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-9I4GV0U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3948] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3948] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 233.99 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.7f1 (696ec25a53d1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projects/NEWRPG/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1660 (ID=0x2184)
+    Vendor:   NVIDIA
+    VRAM:     5966 MB
+    Driver:   32.0.15.8115
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              4b13d819c79144ef8d1e739336728a10
+  Correlation Id:          4136993d71b9b7261671a5ee281f2977
+  External correlation Id: 4436076692926221768
+  Machine Id:              vsX5iN7liXwqaW4NKCI9O5iRKBU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" (connect: 0.00s, validation: 0.00s, handshake: 6.78s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ-notifications" at "2026-02-18T08:03:16.7772486Z"
+[Licensing::Module] Licensing Background thread has ended after 6.79s
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56660
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 10170851685755-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.015115 seconds.
+- Loaded All Assemblies, in  0.763 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 2038 ms
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.318 seconds
+Domain Reload Profiling: 4077ms
+	BeginReloadAssembly (366ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (276ms)
+		LoadAssemblies (287ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (271ms)
+			TypeCache.Refresh (270ms)
+				TypeCache.ScanAssembly (223ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (3318ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3271ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2124ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (809ms)
+			ProcessInitializeOnLoadMethodAttributes (252ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  6.514 seconds
+Refreshing native plugins compatible for Editor in 37.33 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  6.305 seconds
+Domain Reload Profiling: 12815ms
+	BeginReloadAssembly (428ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (5984ms)
+		LoadAssemblies (5931ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (376ms)
+			TypeCache.Refresh (265ms)
+				TypeCache.ScanAssembly (235ms)
+			BuildScriptInfoCaches (95ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (6306ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1097ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (865ms)
+			ProcessInitializeOnLoadMethodAttributes (59ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.17 seconds
+Refreshing native plugins compatible for Editor in 1.99 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6221 unused Assets / (4.5 MB). Loaded Objects now: 7025.
+Memory consumption went from 149.6 MB to 145.0 MB.
+Total: 10.991400 ms (FindLiveObjects: 1.207500 ms CreateObjectMapping: 1.241600 ms MarkObjects: 5.866800 ms  DeleteObjects: 2.674500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 519587.900459 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Grass/rpgpp_lt_grass_small_01b.prefab
+  artifactKey: Guid(e88b7bb02ae149940a5a0cddf34fe370) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Grass/rpgpp_lt_grass_small_01b.prefab using Guid(e88b7bb02ae149940a5a0cddf34fe370) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '17385a4fda28de9ba538a814893e1dd0') in 0.3478891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Hangers/rpgpp_lt_hanger_clothes_01.prefab
+  artifactKey: Guid(9e6377f4cae22eb4194f71c6e76c37b9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Hangers/rpgpp_lt_hanger_clothes_01.prefab using Guid(9e6377f4cae22eb4194f71c6e76c37b9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '1e050acc5d7428b786a706ae2e135722') in 0.2057346 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Spear.prefab
+  artifactKey: Guid(6db645130985f654895e4942c7d8a16a) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Spear.prefab using Guid(6db645130985f654895e4942c7d8a16a) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c4ba962cde9dfbcb4781c6b347d0e3c8') in 0.0680927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Halberd.prefab
+  artifactKey: Guid(8ab9f8272dc4e8e44aa3f236d8e1ead2) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Halberd.prefab using Guid(8ab9f8272dc4e8e44aa3f236d8e1ead2) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '492a1f91382cb8d482978b7057de6055') in 0.1420459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_crate_01.prefab
+  artifactKey: Guid(6843ae0917d340a40acbc619a1f359e4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_crate_01.prefab using Guid(6843ae0917d340a40acbc619a1f359e4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '07c19ad7d0c698152cd97778ce60d2fb') in 0.1202303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab
+  artifactKey: Guid(be87bab05fc86864c83940a0439dd5c9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab using Guid(be87bab05fc86864c83940a0439dd5c9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '7afd87460b79b843fd26375950b447fc') in 0.0464435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_SpellAura_Fire.prefab
+  artifactKey: Guid(03ad2654f9e07194188f6a63eff8b2e0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_SpellAura_Fire.prefab using Guid(03ad2654f9e07194188f6a63eff8b2e0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'fd9d0e1c45fc353b58a357357c8ef30b') in 0.3364913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_trough_01.prefab
+  artifactKey: Guid(7f3b1263233678a4a92861d908051fe3) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_trough_01.prefab using Guid(7f3b1263233678a4a92861d908051fe3) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'fc9a905346c031b0f60cdade38331063') in 0.1505132 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_shed_wood_01.prefab
+  artifactKey: Guid(073f34bd8355fdd4eb53617fa3b9db2f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_shed_wood_01.prefab using Guid(073f34bd8355fdd4eb53617fa3b9db2f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '022d7ccf0088eb2011ffb6747f37950e') in 0.3488491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_terrain_grass_01.prefab
+  artifactKey: Guid(bdf8e7438a7816543998181bd3067573) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_terrain_grass_01.prefab using Guid(bdf8e7438a7816543998181bd3067573) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'dcef544cf59968fd4c47551d7f32b163') in 0.0175584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_02a.prefab
+  artifactKey: Guid(5483d89531d4fe8489d8a4190d0d03e4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_02a.prefab using Guid(5483d89531d4fe8489d8a4190d0d03e4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '9d5c3896d4ff0dff6e02e795eeb630eb') in 0.123364 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Double_Axe.prefab
+  artifactKey: Guid(471d39eb7ed214e42baeb4acfb2d4529) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Double_Axe.prefab using Guid(471d39eb7ed214e42baeb4acfb2d4529) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '54483492652d54f2133cb7a6263a871e') in 0.1593547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Shield.prefab
+  artifactKey: Guid(5dc06ed64db520147912484d5ba21615) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Shield.prefab using Guid(5dc06ed64db520147912484d5ba21615) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '765fe09e52d9f1bd6fede340d79aeb38') in 0.3108208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Shockwave_Explosion.prefab
+  artifactKey: Guid(870a10c1f420abb4598b34344a9e7823) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Shockwave_Explosion.prefab using Guid(870a10c1f420abb4598b34344a9e7823) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '93edeaa0b727bdbf9c1504d440e6cbdb') in 0.5608366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_broom_01.prefab
+  artifactKey: Guid(a463cb358b3f799499b5078f511ef61e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_broom_01.prefab using Guid(a463cb358b3f799499b5078f511ef61e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c11ea71ab9a3b8f9600d3665bb81ab77') in 0.2411973 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_wood_path_01a.prefab
+  artifactKey: Guid(c96016c34e7be62488e588470988ef5b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_wood_path_01a.prefab using Guid(c96016c34e7be62488e588470988ef5b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'd48683e561a5de1bc92da49186a4468f') in 0.2473974 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/HumanM_Dummy_Purple.prefab
+  artifactKey: Guid(838e3b1ccba74024688b3e3f7c49decd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/HumanM_Dummy_Purple.prefab using Guid(838e3b1ccba74024688b3e3f7c49decd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '00a5be65a009fad46afc948adbcb37c7') in 0.1493457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 264
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanM_Dummy_Red - Polearm.prefab
+  artifactKey: Guid(5e02feb93337456458b0267308c59947) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanM_Dummy_Red - Polearm.prefab using Guid(5e02feb93337456458b0267308c59947) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '0ae250b47a4746532bf79bbd18626b69') in 0.2888451 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 264
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Grass/rpgpp_lt_grass_small_01a.prefab
+  artifactKey: Guid(00e2e59cbc04eab4a982218df54ce70b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Grass/rpgpp_lt_grass_small_01a.prefab using Guid(00e2e59cbc04eab4a982218df54ce70b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '9641bc47f8f679ed8b1a6c265254a0bc') in 0.2592046 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_wagon_01.prefab
+  artifactKey: Guid(87d1d734739f10440b2bdbb449c09a9e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_wagon_01.prefab using Guid(87d1d734739f10440b2bdbb449c09a9e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '56bbd44f93aa1135f84cb08263228b76') in 0.250109 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_small_02.prefab
+  artifactKey: Guid(9f21020355643c74c88002634abcdabd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_small_02.prefab using Guid(9f21020355643c74c88002634abcdabd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '4d9fc9825d88f125878419aae52618b1') in 0.1047087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Flowers/rpgpp_lt_flower_01.prefab
+  artifactKey: Guid(1aad01ae01d836647b215e40f1f4c1a7) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Flowers/rpgpp_lt_flower_01.prefab using Guid(1aad01ae01d836647b215e40f1f4c1a7) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '572c8be6c971a9427ca7689c07adeece') in 0.1305495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_01.prefab
+  artifactKey: Guid(bbb972e8372282f4093c9484693385fd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_01.prefab using Guid(bbb972e8372282f4093c9484693385fd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '0e8916a4cd2829c0c0cc058d2b2c727f') in 0.1192537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Greatsword.prefab
+  artifactKey: Guid(9d82d845404be7e4396e77f2de5fd79f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Greatsword.prefab using Guid(9d82d845404be7e4396e77f2de5fd79f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '3301b9d5140013de385b1c8f7cda26b5') in 0.0756126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_mountain_01.prefab
+  artifactKey: Guid(9d200fbd47e9c7f45ad54450ebd25b94) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_mountain_01.prefab using Guid(9d200fbd47e9c7f45ad54450ebd25b94) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '907915b94ae8631343ee6aaa94e453ad') in 0.0419229 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Wizard_Staff.prefab
+  artifactKey: Guid(d2ea171a0f130f246bf1206570134a59) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Wizard_Staff.prefab using Guid(d2ea171a0f130f246bf1206570134a59) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'd5ae7cbfd426359ba9ee897fc140a835') in 0.073539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Polearm.prefab
+  artifactKey: Guid(70e0ccbe3643bd040888da7b8666ba1c) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Polearm.prefab using Guid(70e0ccbe3643bd040888da7b8666ba1c) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'f1e3e0b9ea37b244b77b17da88794ac0') in 0.0654996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Scimitar.prefab
+  artifactKey: Guid(7228022b7b5317a46b8b18021da33abe) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Scimitar.prefab using Guid(7228022b7b5317a46b8b18021da33abe) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '1636928131d1a40bc2ae0ecb5a2953c2') in 0.0497193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Greatsword.prefab
+  artifactKey: Guid(2c23c941dbdc1534eb6c7302246d6b29) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Greatsword.prefab using Guid(2c23c941dbdc1534eb6c7302246d6b29) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'a722c444fd45c0298151d2df99481b31') in 0.1308019 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 264
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Dual Wield.prefab
+  artifactKey: Guid(e50d8f3bdcd56ad4b969dda5422e9099) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Dual Wield.prefab using Guid(e50d8f3bdcd56ad4b969dda5422e9099) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c8c7e715b6784a938373b54ca2bc5f50') in 0.2012049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 290
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_vase_02.prefab
+  artifactKey: Guid(645e0ccb96eef934aa12bd4c02a4bd66) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_vase_02.prefab using Guid(645e0ccb96eef934aa12bd4c02a4bd66) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '29f11a081fd4d5fbedddba999927de9a') in 0.1573714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_F.prefab
+  artifactKey: Guid(73e24cf6536bfef4b98ccd6eb529a5fd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_F.prefab using Guid(73e24cf6536bfef4b98ccd6eb529a5fd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'edcdb9342e7b2679c18899c7c33dee1a') in 0.1613047 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 247
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_02.prefab
+  artifactKey: Guid(491dc122236ad9749a046177ea69736d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_02.prefab using Guid(491dc122236ad9749a046177ea69736d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '6d32ee5c30815c7d1bbfd7e3fd3a4971') in 0.0839457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Trees/rpgpp_lt_tree_pine_01.prefab
+  artifactKey: Guid(22a3fd8d3e59a1149bdcd775c0e87241) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Trees/rpgpp_lt_tree_pine_01.prefab using Guid(22a3fd8d3e59a1149bdcd775c0e87241) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '425290a220d95dff0703a8024706d1eb') in 0.1772684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Demo.unity
+  artifactKey: Guid(5e7af4bd95ac53a4cb784a9eedf8f6f9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Demo.unity using Guid(5e7af4bd95ac53a4cb784a9eedf8f6f9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter)Opening scene 'Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Demo.unity additively'
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Demo.unity'
+	Deserialize:            1168.228 ms
+	Integration:            1431.297 ms
+	Integration of assets:  0.268 ms
+	Thread Wait Time:       -0.233 ms
+	Total Operation Time:   2599.560 ms
+ -> (artifact id: '1cf6405ff3e5ec547d7a1b817bd2e72c') in 3.2548031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 303
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Rock_01.prefab
+  artifactKey: Guid(c6308cb7062fac34e8e50600086b12a1) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Rock_01.prefab using Guid(c6308cb7062fac34e8e50600086b12a1) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'fd3a853754f8145f6b8f961eba141026') in 0.1456647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Big_Rock.prefab
+  artifactKey: Guid(c6c6249439b8d5f43aa8d2acd27b62c5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Big_Rock.prefab using Guid(c6c6249439b8d5f43aa8d2acd27b62c5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'de2c0937ac0c988070d5247d6e1c5745') in 0.1470588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Pitchfork.prefab
+  artifactKey: Guid(82294897b3e479746ad0d81b2037652d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Pitchfork.prefab using Guid(82294897b3e479746ad0d81b2037652d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'e877f4b1b0bae0849689cab281387e1f') in 0.2474708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Plants/rpgpp_lt_plant_01.prefab
+  artifactKey: Guid(5286e490afadac545ae3a1595b1e96e1) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Plants/rpgpp_lt_plant_01.prefab using Guid(5286e490afadac545ae3a1595b1e96e1) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'ce5ac5b4fc9efbff69c6f00a406de508') in 0.0917993 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bearded_Axe.prefab
+  artifactKey: Guid(103991a4cea9ec247851053c49e3eb4a) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bearded_Axe.prefab using Guid(103991a4cea9ec247851053c49e3eb4a) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '371b470a73d9c2fca4f9da82b61b067b') in 0.0604339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_sack_01.prefab
+  artifactKey: Guid(f274f0fb5e5bc294ca9a0ff4cf1f0ff7) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_sack_01.prefab using Guid(f274f0fb5e5bc294ca9a0ff4cf1f0ff7) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '759bb3ef6fc1d82f7f97ac4ec8bc622f') in 0.1113759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_sack_02_set.prefab
+  artifactKey: Guid(c305b7f4be3710147a9485b5d3bdf216) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_sack_02_set.prefab using Guid(c305b7f4be3710147a9485b5d3bdf216) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'f3c112e8fbd9607bb87607b405aaf1e1') in 0.0523958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_barrel_01.prefab
+  artifactKey: Guid(08b7d3dcb8d6b9247b1800cd79905e16) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_barrel_01.prefab using Guid(08b7d3dcb8d6b9247b1800cd79905e16) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c2d83e7cfe6892f98d32e537eba6746a') in 0.1104302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Buildings/Bld_closed/rpgpp_lt_building_05.prefab
+  artifactKey: Guid(386f40ad68cdd3c4fbcb471ef2d93772) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Buildings/Bld_closed/rpgpp_lt_building_05.prefab using Guid(386f40ad68cdd3c4fbcb471ef2d93772) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'fd3338bf8ed7022e543d4ad565820180') in 0.2209679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Leaf_Blade.prefab
+  artifactKey: Guid(9a4f947eaa2dd8e4aaf05ac434320c9d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Leaf_Blade.prefab using Guid(9a4f947eaa2dd8e4aaf05ac434320c9d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '0f068d9811041a24a0874ed2d3304d92') in 0.066627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Ground_03.prefab
+  artifactKey: Guid(3f9b178ccd3b86f4ebbfc1f5a2815e56) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Ground_03.prefab using Guid(3f9b178ccd3b86f4ebbfc1f5a2815e56) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c214ca739872b6fe0889f97f24ef5620') in 0.0499644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Sky/rpgpp_lt_sky_01.prefab
+  artifactKey: Guid(f31c6bb6e68212e41b0bcae74612a240) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Sky/rpgpp_lt_sky_01.prefab using Guid(f31c6bb6e68212e41b0bcae74612a240) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '62314be80d1443070a312832811f2d10') in 0.0759996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Shields/rpgpp_lt_shield_wall_01b.prefab
+  artifactKey: Guid(0aae23549399ae240aa3fcaf1b7ae6b0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Shields/rpgpp_lt_shield_wall_01b.prefab using Guid(0aae23549399ae240aa3fcaf1b7ae6b0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '2ea912ed7c9a4f569aef4b2aa242d1d3') in 0.102423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_01a.prefab
+  artifactKey: Guid(8973d278752e1ac44a8f392b039ad7dd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_01a.prefab using Guid(8973d278752e1ac44a8f392b039ad7dd) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '34a3e0137f3d5f7ebc7245cfb5fb7893') in 0.1615527 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_03.prefab
+  artifactKey: Guid(0fd5be61d8c00de419d45d6bf745a69c) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rock_03.prefab using Guid(0fd5be61d8c00de419d45d6bf745a69c) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '13f001bb7944aa0e6af776e289a043af') in 0.3253546 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_crate_02.prefab
+  artifactKey: Guid(762c7ce7ac5a7b84390c6e08365bfa8f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_crate_02.prefab using Guid(762c7ce7ac5a7b84390c6e08365bfa8f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'dc33ec44e7bc9e414815e44fcf8ea866') in 0.0818172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Tables/rpgpp_lt_table_01.prefab
+  artifactKey: Guid(4c1686a5131ac8b45bfe913f509289c0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Tables/rpgpp_lt_table_01.prefab using Guid(4c1686a5131ac8b45bfe913f509289c0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '2cba1eae61901c96f82ffac902aa16a0') in 0.0468761 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Scenes/DemoScene.unity
+  artifactKey: Guid(8073c298b32b2f342bcc49b1c9c680b5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Scenes/DemoScene.unity using Guid(8073c298b32b2f342bcc49b1c9c680b5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter)Opening scene 'Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Scenes/DemoScene.unity additively'
+Loaded scene 'Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Scenes/DemoScene.unity'
+	Deserialize:            180.795 ms
+	Integration:            4.316 ms
+	Integration of assets:  0.045 ms
+	Thread Wait Time:       -0.033 ms
+	Total Operation Time:   185.123 ms
+ -> (artifact id: '1234eee304f97e913d5cfc5ebfd1f881') in 0.3960979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 264
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_rake_01.prefab
+  artifactKey: Guid(b44415eef131de742a4190453fc4d68e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_rake_01.prefab using Guid(b44415eef131de742a4190453fc4d68e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'c769a0275743fcfb6ca7fc7a505cda77') in 0.0868649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_02.prefab
+  artifactKey: Guid(e289bf5debb17f6459818c207d781953) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_02.prefab using Guid(e289bf5debb17f6459818c207d781953) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '0d3db07472c094aaa8a0c4ba6c17540f') in 0.1302982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Banners/rpgpp_lt_banner_01b.prefab
+  artifactKey: Guid(002f7a569314a244fb643e8ea8d00376) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Banners/rpgpp_lt_banner_01b.prefab using Guid(002f7a569314a244fb643e8ea8d00376) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'b587e8c388e448ff450f65d44b35c930') in 0.2137771 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bone_Shiv.prefab
+  artifactKey: Guid(5857e8b84a9e3234a890467436f675e8) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bone_Shiv.prefab using Guid(5857e8b84a9e3234a890467436f675e8) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '5b8cdf63bc6fc157eba2875c3930af22') in 0.0152252 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Banners/rpgpp_lt_banner_01a.prefab
+  artifactKey: Guid(e1032c9b5d7d362489670d42997dceb5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Banners/rpgpp_lt_banner_01a.prefab using Guid(e1032c9b5d7d362489670d42997dceb5) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '5697ac7315ad0e477c995741498cf087') in 0.1777703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bat.prefab
+  artifactKey: Guid(c420001fcfd49a146a531cbf4de75a99) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bat.prefab using Guid(c420001fcfd49a146a531cbf4de75a99) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '3a96022758787ad969e276e16ddd2a28') in 0.0309649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

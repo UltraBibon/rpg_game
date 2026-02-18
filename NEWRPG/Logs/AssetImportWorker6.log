@@ -1,0 +1,1815 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.7f1 (696ec25a53d1) revision 6909634'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 8101 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" at "2026-02-18T07:45:25.5939978Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-02-18T07:45:25Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+D:/Projects/NEWRPG
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+53329
+-licensingIpc
+LicenseClient-lEs7G-RmNHOzUrQG83ZyQ
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Projects/NEWRPG
+D:/Projects/NEWRPG
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [4420]  Target information:
+
+Player connection [4420]  * "[IP] 10.112.15.7 [Port] 0 [Flags] 2 [Guid] 590033769 [EditorId] 590033769 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-9I4GV0U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [4420] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [4420] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 295.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.7f1 (696ec25a53d1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projects/NEWRPG/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1660 (ID=0x2184)
+    Vendor:   NVIDIA
+    VRAM:     5966 MB
+    Driver:   32.0.15.8115
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56204
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              978a8d51d9104000a3d0cd2fbcac8b66
+  Correlation Id:          4136993d71b9b7261671a5ee281f2977
+  External correlation Id: 1151227662768685238
+  Machine Id:              vsX5iN7liXwqaW4NKCI9O5iRKBU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" (connect: 0.00s, validation: 0.04s, handshake: 1.83s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ-notifications" at "2026-02-18T07:45:27.4574946Z"
+[Licensing::Module] Licensing Background thread has ended after 1.86s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 10170851685755-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.044135 seconds.
+- Loaded All Assemblies, in  0.712 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 620 ms
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.201 seconds
+Domain Reload Profiling: 1909ms
+	BeginReloadAssembly (303ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (110ms)
+	LoadAllAssembliesAndSetupDomain (236ms)
+		LoadAssemblies (299ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (229ms)
+			TypeCache.Refresh (227ms)
+				TypeCache.ScanAssembly (205ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1201ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1140ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (716ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (212ms)
+			ProcessInitializeOnLoadMethodAttributes (118ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  3.687 seconds
+Refreshing native plugins compatible for Editor in 125.60 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.698 seconds
+Domain Reload Profiling: 7369ms
+	BeginReloadAssembly (472ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (3098ms)
+		LoadAssemblies (3204ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (278ms)
+			TypeCache.Refresh (204ms)
+				TypeCache.ScanAssembly (181ms)
+			BuildScriptInfoCaches (59ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3699ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (794ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (33ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (154ms)
+			ProcessInitializeOnLoadAttributes (525ms)
+			ProcessInitializeOnLoadMethodAttributes (66ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 1.95 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6221 unused Assets / (4.1 MB). Loaded Objects now: 7024.
+Memory consumption went from 149.5 MB to 145.4 MB.
+Total: 8.677800 ms (FindLiveObjects: 0.761700 ms CreateObjectMapping: 0.973300 ms MarkObjects: 4.905300 ms  DeleteObjects: 2.036800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 518549.872334 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Sky
+  artifactKey: Guid(a4390f396a63a0c4687d3369d614194e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Sky using Guid(a4390f396a63a0c4687d3369d614194e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9a26fa92a9bac57203593a929eee4c76') in 0.1429863 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male
+  artifactKey: Guid(f2c0bdf39740723408c784517a995932) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male using Guid(f2c0bdf39740723408c784517a995932) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0f9ad1533816c87f24c058ba4fa7915d') in 0.0542713 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Shockwave_Cone.fbx
+  artifactKey: Guid(74b3bec14d2e6e1409d6fdfc0f9503ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Shockwave_Cone.fbx using Guid(74b3bec14d2e6e1409d6fdfc0f9503ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c48ae064b90b1d6213eebaa4a3148a79') in 0.1980121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations
+  artifactKey: Guid(b6e7451db795eb14b8b86c01246b4e45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations using Guid(b6e7451db795eb14b8b86c01246b4e45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7671d8f02026c9e14626f0b4f6523a41') in 0.0095256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement
+  artifactKey: Guid(14b354c87e646e24b84a04de67edf8a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement using Guid(14b354c87e646e24b84a04de67edf8a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f280063aeb08febe71db718773a167b6') in 0.0138298 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Models
+  artifactKey: Guid(7278ad681fe961a49a8889ba9f9d45df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Models using Guid(7278ad681fe961a49a8889ba9f9d45df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3faea6f311479bc49535987c52a626c3') in 0.0880598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio
+  artifactKey: Guid(45fb18fd3feb1024ba4eafbab81594e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio using Guid(45fb18fd3feb1024ba4eafbab81594e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d3cc515e53e7d273756666b9cfa3ac9') in 0.0679471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Idles/HumanF@Idle01-Idle03.fbx
+  artifactKey: Guid(a9a94d827f7df1244b309db5dae9cebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Idles/HumanF@Idle01-Idle03.fbx using Guid(a9a94d827f7df1244b309db5dae9cebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60d3e2df4beb48910b727af973c6e583') in 0.3064492 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Directional/HumanF@MagicAttackDirect1H01_L - Cast.fbx
+  artifactKey: Guid(8d26d2134d6483544803dba1a2b66a11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Directional/HumanF@MagicAttackDirect1H01_L - Cast.fbx using Guid(8d26d2134d6483544803dba1a2b66a11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8f92c6191cea5b6db8e0ac9bf047be6f') in 0.2248243 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Human_MageBook.prefab
+  artifactKey: Guid(450ab7127e162f34fbc432a76b68de30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Human_MageBook.prefab using Guid(450ab7127e162f34fbc432a76b68de30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c35ae7311601cceffc66977a529c6730') in 0.3298922 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call
+  artifactKey: Guid(1fce43ce1d7707b48b495a54bde8d9aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call using Guid(1fce43ce1d7707b48b495a54bde8d9aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '20b4823bbee24f2450cf8d3b2da27768') in 0.1810686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Heal.prefab
+  artifactKey: Guid(10f20a501ddb3db4db094749bb054e68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Heal.prefab using Guid(10f20a501ddb3db4db094749bb054e68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cf307763fd8757ff59632fcdab72d60c') in 0.4867683 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Omnidirectional/HumanF@MagicAttackOmni01 - Cast.fbx
+  artifactKey: Guid(f933ebfa1a6efc94fada1443b124ad3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Omnidirectional/HumanF@MagicAttackOmni01 - Cast.fbx using Guid(f933ebfa1a6efc94fada1443b124ad3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a986e96c4d8b2a82423914bbed772cda') in 0.1269262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_ForwardRight.fbx
+  artifactKey: Guid(5088dccb2ba6bc8478f1dc0919d3e8cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_ForwardRight.fbx using Guid(5088dccb2ba6bc8478f1dc0919d3e8cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72b2d315b3633ab73168c86da2fbabcc') in 0.1714742 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Spark.fbx
+  artifactKey: Guid(dfe064bdc46e96f4d998f23036a64f26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Spark.fbx using Guid(dfe064bdc46e96f4d998f23036a64f26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a57ed38a25c0a74df99034533463ccc7') in 0.0161031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/RootMotion/HumanF@Run01_BackwardLeft [RM].fbx
+  artifactKey: Guid(06db7ead6cfa3054aaa7cf24fa1d249b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/RootMotion/HumanF@Run01_BackwardLeft [RM].fbx using Guid(06db7ead6cfa3054aaa7cf24fa1d249b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '66fcd7c8a4d569475d41f2d69980e245') in 0.3885833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Textures/Human_Spell_Smoke_Texture.tga
+  artifactKey: Guid(da56f2e4a74c3b04ab4ac98b78227ad3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Textures/Human_Spell_Smoke_Texture.tga using Guid(da56f2e4a74c3b04ab4ac98b78227ad3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)[Licensing::Client] Successfully resolved entitlement details
+ -> (artifact id: 'f0e905db23f92340adcb07e2edf34707') in 0.1157016 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_F.prefab
+  artifactKey: Guid(73e24cf6536bfef4b98ccd6eb529a5fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_F.prefab using Guid(73e24cf6536bfef4b98ccd6eb529a5fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0f2f549e5f6cea8c6811b97ddd9cfc7') in 0.7509021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 247
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Human_MageBook.fbx
+  artifactKey: Guid(3d77a7b44ade59749b9562a010e2aa35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Human_MageBook.fbx using Guid(3d77a7b44ade59749b9562a010e2aa35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7e651d6bcee4f11646e8f4df8f9dd979') in 0.0168602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses
+  artifactKey: Guid(6e8891b4ee5f33644a4d56ebad0d4170) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses using Guid(6e8891b4ee5f33644a4d56ebad0d4170) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c7f1cdd990a785e9af558c332578cdd7') in 0.0316568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_R.fbx
+  artifactKey: Guid(0ec27b2ee6dda6d459311de3c0df0adb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_R.fbx using Guid(0ec27b2ee6dda6d459311de3c0df0adb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd3e2b8b1d2a1e1258bb8ca559052d594') in 0.0410452 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Fireball.mat
+  artifactKey: Guid(84ab2e9a895d7f348a0c841a78733181) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Fireball.mat using Guid(84ab2e9a895d7f348a0c841a78733181) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '48027e06c81df718b85d0fd33eaf5b04') in 0.2061904 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Social/Conversation
+  artifactKey: Guid(f9507c68eeb7d1d4c9cf86799a26832e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Social/Conversation using Guid(f9507c68eeb7d1d4c9cf86799a26832e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8b974311ff3ac32a048ddd851aaf7e08') in 0.0630258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Scripts/SpineProxy.cs
+  artifactKey: Guid(dd95fd526fbaddd4e96feb1b5b051f7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Scripts/SpineProxy.cs using Guid(dd95fd526fbaddd4e96feb1b5b051f7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6791bf156f96e161b3935ef4cb760468') in 0.0266688 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood
+  artifactKey: Guid(02e35356e96446740bb0b519e7fd9289) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood using Guid(02e35356e96446740bb0b519e7fd9289) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ee74c314871fc5718ce1a473c216e8b2') in 0.0221715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_ForwardRight [RM].fbx
+  artifactKey: Guid(7c23c3776f1ce0248aaa1fa0043581cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_ForwardRight [RM].fbx using Guid(7c23c3776f1ce0248aaa1fa0043581cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '17a002f3ca6cbd514518f396416efa79') in 0.3135861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Fireball_Large.prefab
+  artifactKey: Guid(a482790e02aaa7949919e907d04061b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Fireball_Large.prefab using Guid(a482790e02aaa7949919e907d04061b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fb426a5edb5fa8a608201a53ed4d54c1') in 0.5306593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Materials
+  artifactKey: Guid(4d3b63fcb0486f848b58d507c8d70b9e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LocationStuff/MainLocationAssets/Materials using Guid(4d3b63fcb0486f848b58d507c8d70b9e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0e8094d66464e84b806b532414a28dc') in 0.0094061 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs
+  artifactKey: Guid(d00c71d24c7056945b5a9c1265d3cdcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs using Guid(d00c71d24c7056945b5a9c1265d3cdcf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '448837fc2288f239130a223222c3232f') in 0.0095732 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@CastingDeaths.controller
+  artifactKey: Guid(3219fb6bef5a8b34f997e60c34d23e4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@CastingDeaths.controller using Guid(3219fb6bef5a8b34f997e60c34d23e4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '005c0d660b635ed9f795b7cfa4b0a93a') in 0.0542096 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions
+  artifactKey: Guid(c88eb6ce85fdaec4d888ec5047a2f5a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions using Guid(c88eb6ce85fdaec4d888ec5047a2f5a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7b95044c2ae541cf796b6e59a43381de') in 0.010308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Materials
+  artifactKey: Guid(51ecd5c3ff236ad45a534cf2180c75ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Materials using Guid(51ecd5c3ff236ad45a534cf2180c75ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6b100045de9df2ffe480ffcca3abde70') in 0.0097584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Right [RM].fbx
+  artifactKey: Guid(c94ea603add67b745a5c6198446707fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Right [RM].fbx using Guid(c94ea603add67b745a5c6198446707fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9a80531c2c918369f891c0616681ef34') in 0.1053242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Social
+  artifactKey: Guid(f2c3f25206bc5304593237a67a5a30b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Social using Guid(f2c3f25206bc5304593237a67a5a30b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6b7dc398a1c343fda9fb7e0ed24a7fcf') in 0.0616345 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Models/Avatar Masks
+  artifactKey: Guid(7913c8be7c5917b4b92b228ee0d8a9d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Models/Avatar Masks using Guid(7913c8be7c5917b4b92b228ee0d8a9d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd87a8167cb7e4b4209e82b1b07e29b83') in 0.0094707 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/RootMotion
+  artifactKey: Guid(b30791e7b86b5fd459b5a1e7524a51ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/RootMotion using Guid(b30791e7b86b5fd459b5a1e7524a51ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '82773897a05d70d3768c2c0f6fe5f70d') in 0.1804815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run
+  artifactKey: Guid(c05c587ee4b52c140b281cbbb11edb94) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run using Guid(c05c587ee4b52c140b281cbbb11edb94) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5053b1a27e6042a47cecfab9b8c9a1f') in 0.0186136 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Materials
+  artifactKey: Guid(e5a63be753497564491d18960755a602) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Materials using Guid(e5a63be753497564491d18960755a602) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d6490d6d72c598ec5e6da4c1db344a7') in 0.0564418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Tables
+  artifactKey: Guid(a16cecc9521895f429fc776e5a00616a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Tables using Guid(a16cecc9521895f429fc776e5a00616a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1f1a1b564d703fe798a60001b7d350a5') in 0.0097325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Aura.mat
+  artifactKey: Guid(82d5c9da3113c9048a5635df80404819) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Aura.mat using Guid(82d5c9da3113c9048a5635df80404819) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c10eec8357c2d5f69946137e9213e9d6') in 0.0132408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Models/Avatar Masks/Hands/Human Hand Left Mask.mask
+  artifactKey: Guid(b7a9bc6acd2eaa941ab64d230864a316) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Models/Avatar Masks/Hands/Human Hand Left Mask.mask using Guid(b7a9bc6acd2eaa941ab64d230864a316) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '477f9d506d6f727babccb323156d330f') in 0.3208009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.841087 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Aura.mat
+  artifactKey: Guid(82d5c9da3113c9048a5635df80404819) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Aura.mat using Guid(82d5c9da3113c9048a5635df80404819) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '037ee3f0176fcc846cd182757bbd3512') in 0.2056268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.918217 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Fireball.mat
+  artifactKey: Guid(84ab2e9a895d7f348a0c841a78733181) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Fireball.mat using Guid(84ab2e9a895d7f348a0c841a78733181) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0bc9b4edd84e50b08aa9aa5f3f19eba6') in 0.0341991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_Forward.fbx
+  artifactKey: Guid(40786e67f3ceb094b9c00543f295cb5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_Forward.fbx using Guid(40786e67f3ceb094b9c00543f295cb5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'da5c7c1e5ea9962bb817841055da83cd') in 0.1441334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@IdlesBook_R.controller
+  artifactKey: Guid(489611abf107d6a4a8b098e4bb2d4656) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@IdlesBook_R.controller using Guid(489611abf107d6a4a8b098e4bb2d4656) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fd2c16adf0aa007c11a0ea00250283ea') in 0.557184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Pitchfork.prefab
+  artifactKey: Guid(82294897b3e479746ad0d81b2037652d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Pitchfork.prefab using Guid(82294897b3e479746ad0d81b2037652d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '806f49d42ee8f0782b46c97991b16d4e') in 6.6189534 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@RunStrafe01_ForwardLeft - Polearm.overrideController
+  artifactKey: Guid(aceff93f35e4f6c4abab5f8f7722b459) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@RunStrafe01_ForwardLeft - Polearm.overrideController using Guid(aceff93f35e4f6c4abab5f8f7722b459) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '39b02e698cb408b165dc88ebe3da5769') in 0.2370286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models
+  artifactKey: Guid(2d8c6d0731b17774290f67ca01a32724) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models using Guid(2d8c6d0731b17774290f67ca01a32724) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac351abdb041aa8a59380488b2ceba5f') in 0.0372041 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Backward [RM].fbx
+  artifactKey: Guid(31116f689ea4d374593385937d990c7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Backward [RM].fbx using Guid(31116f689ea4d374593385937d990c7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95c33e585885ace22fdc1bf9746a3924') in 0.0836298 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/HumanM@Run01_Left.fbx
+  artifactKey: Guid(9f9dbe8815370164d8a2214328af4f13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Run/HumanM@Run01_Left.fbx using Guid(9f9dbe8815370164d8a2214328af4f13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '19ebfdcddc89a6e18c9f2bd2131344f9') in 0.0937679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab
+  artifactKey: Guid(be87bab05fc86864c83940a0439dd5c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab using Guid(be87bab05fc86864c83940a0439dd5c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ffdcee1429f7b365dabb8d18f85bbc02') in 0.0631793 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H
+  artifactKey: Guid(a1896da8ed23ddb4190071d86aaf9279) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H using Guid(a1896da8ed23ddb4190071d86aaf9279) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '749812c4e1092bc24cb2ed1a0b3c3bb6') in 0.020588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@RunStrafe01_ForwardRight - 2H.overrideController
+  artifactKey: Guid(0da82aabb5fb6084f91acb37790d6932) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@RunStrafe01_ForwardRight - 2H.overrideController using Guid(0da82aabb5fb6084f91acb37790d6932) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '84321fda970dc79b94ca98d32db6f6cc') in 0.7217306 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@RunStrafe01_ForwardRight - 1H.overrideController
+  artifactKey: Guid(77ba38988385da54387fd06f76c1009a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@RunStrafe01_ForwardRight - 1H.overrideController using Guid(77ba38988385da54387fd06f76c1009a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f7bde783b2582e7b28013e9224575ef2') in 0.2717267 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Double_Axe.prefab
+  artifactKey: Guid(471d39eb7ed214e42baeb4acfb2d4529) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Double_Axe.prefab using Guid(471d39eb7ed214e42baeb4acfb2d4529) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '41427dddfe6c7e3cf1788197ff21601d') in 0.0533603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@ObjectBook01_L.fbx
+  artifactKey: Guid(ed93668243486da43b9d107ee070db97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@ObjectBook01_L.fbx using Guid(ed93668243486da43b9d107ee070db97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1f3c60ea7dae1286f66f86aa8e639e90') in 0.1119815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Shockwave_Ground.mat
+  artifactKey: Guid(ec87ce62a1efa3f4f9f3a6585af88c6e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Shockwave_Ground.mat using Guid(ec87ce62a1efa3f4f9f3a6585af88c6e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '154f8abc2dfd41165da57662cd11ec4b') in 0.138402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Dual Wield.prefab
+  artifactKey: Guid(e50d8f3bdcd56ad4b969dda5422e9099) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Dual Wield.prefab using Guid(e50d8f3bdcd56ad4b969dda5422e9099) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f1e5ab7cea6719467fbf7c1cba04798') in 0.1990825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 265
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Big_Rock.prefab
+  artifactKey: Guid(c6c6249439b8d5f43aa8d2acd27b62c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Big_Rock.prefab using Guid(c6c6249439b8d5f43aa8d2acd27b62c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a61aa8cc78fadf9e68d77635cf87eb7c') in 0.1048175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Omnidirectional/HumanM@MagicAttackOmni01 - Load.fbx
+  artifactKey: Guid(48740288977d86d4b8adad7dd6194798) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Omnidirectional/HumanM@MagicAttackOmni01 - Load.fbx using Guid(48740288977d86d4b8adad7dd6194798) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bedc2098279ce968910ddd8b3fb9db24') in 0.5040688 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Shield/HumanF@AttackShield01.fbx
+  artifactKey: Guid(6683d02f31b83724daa4714c986bd1f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Shield/HumanF@AttackShield01.fbx using Guid(6683d02f31b83724daa4714c986bd1f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1bc8e78a6dcc9fe89bdc73982e249096') in 0.0294106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@ObjectGripShoulder01_L.fbx
+  artifactKey: Guid(34c82bacd0fd8e3479e180b4e5aca0a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@ObjectGripShoulder01_L.fbx using Guid(34c82bacd0fd8e3479e180b4e5aca0a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b11efc41a771092c2d4da31527e28a98') in 0.1630379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@RunStrafe01_BackwardLeft - Polearm.overrideController
+  artifactKey: Guid(dc19351b45006754794d859e0d4e4866) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@RunStrafe01_BackwardLeft - Polearm.overrideController using Guid(dc19351b45006754794d859e0d4e4866) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2b580bc900df6359fd3154ce32cfab71') in 0.1115576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers
+  artifactKey: Guid(5e4458a0f238f704cbfa09284a63a703) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers using Guid(5e4458a0f238f704cbfa09284a63a703) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b21238fb693f0449c8771a515b30f35c') in 0.2471404 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_Left - 1H.overrideController
+  artifactKey: Guid(70407d8f22beae74ea9f8134c8822b83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_Left - 1H.overrideController using Guid(70407d8f22beae74ea9f8134c8822b83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '71cd1922d6da8c7101fc4263d73bbb69') in 0.0682112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@RunStrafe01_BackwardRight - 2H.controller
+  artifactKey: Guid(2de1b2812f9db534a88df0250a92ebcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@RunStrafe01_BackwardRight - 2H.controller using Guid(2de1b2812f9db534a88df0250a92ebcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '33b9de978c1b1c9765a81638c3764dd7') in 0.0197998 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@IdlesBook_L.controller
+  artifactKey: Guid(62fcadbdd98a29343b8311bb977b99e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@IdlesBook_L.controller using Guid(62fcadbdd98a29343b8311bb977b99e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6aa9dd28eff02711097c7fe7abdc2b1b') in 0.0259427 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Lightning_Strike.fbx
+  artifactKey: Guid(938ff37259bba394eacf26fdbda1179c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Lightning_Strike.fbx using Guid(938ff37259bba394eacf26fdbda1179c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2af46f029f9134b6da945cd99e52989a') in 0.044846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@WeaponHoldPolearm01.fbx
+  artifactKey: Guid(4c457101953390e428f3996252f89ce6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@WeaponHoldPolearm01.fbx using Guid(4c457101953390e428f3996252f89ce6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1fd95fa3604ac99aa578ea71e478a0be') in 0.0659332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Warhammer.prefab
+  artifactKey: Guid(b0b1d50816a46b14eb6752db3588fec9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Warhammer.prefab using Guid(b0b1d50816a46b14eb6752db3588fec9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd8724f41882a17d2505688a19c23ed2') in 0.0937632 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Shield
+  artifactKey: Guid(e36adba7d923cb34f896199a77c3437f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Shield using Guid(e36adba7d923cb34f896199a77c3437f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '011f34d5e92ae19111b16897a317307b') in 0.2667471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call/HumanM@MagicAttackCall1H01_L.fbx
+  artifactKey: Guid(35f6feb4c51bae84c97cc9a8d0b991dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call/HumanM@MagicAttackCall1H01_L.fbx using Guid(35f6feb4c51bae84c97cc9a8d0b991dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e659023d3a86cf92e5fb14899dbfc345') in 0.3193443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells
+  artifactKey: Guid(456b4d89ca4fe314183dc721ecbe223e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells using Guid(456b4d89ca4fe314183dc721ecbe223e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fd98ea0393dfcf54be96f5422302ba35') in 0.0093092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Lightning02.mat
+  artifactKey: Guid(16745439f62b9e1478d94a718d5f16c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Lightning02.mat using Guid(16745439f62b9e1478d94a718d5f16c0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07aa992a49111b6e64ba5f2bf3ab1307') in 0.015978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Polearm
+  artifactKey: Guid(599d3bd6a6c705845acfd5bd677b9e2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Polearm using Guid(599d3bd6a6c705845acfd5bd677b9e2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8e3ef525f44594828213cc20beffa5c') in 0.0110113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_Right - 2H.overrideController
+  artifactKey: Guid(74ecaaf3694067349818048ac8736519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_Right - 2H.overrideController using Guid(74ecaaf3694067349818048ac8736519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca39c754b39e3f396d5848914324bd59') in 0.0284157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_BackwardLeft - 2H.overrideController
+  artifactKey: Guid(815d417d8d2aee04aa9b2567b578415b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_BackwardLeft - 2H.overrideController using Guid(815d417d8d2aee04aa9b2567b578415b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e2e2d59fc7390072e64f1a09c443fe83') in 0.1329677 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe
+  artifactKey: Guid(2999632eb052cfc4f9d137e836e0ac9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe using Guid(2999632eb052cfc4f9d137e836e0ac9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '570d64c56d6b98b627a178573960a4ea') in 0.0098299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_BackwardLeft - Polearm.controller
+  artifactKey: Guid(8196191029710a04b810f567576e1b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_BackwardLeft - Polearm.controller using Guid(8196191029710a04b810f567576e1b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4348511f8056104c027b497cad3ea7e0') in 0.0131118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H
+  artifactKey: Guid(0dd0bf12aac74b24084b5e5f7f3ebdc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H using Guid(0dd0bf12aac74b24084b5e5f7f3ebdc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e627d5cea2d85b3ca6efbdebf57f6339') in 0.0099627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Wizard_Staff.prefab
+  artifactKey: Guid(d2ea171a0f130f246bf1206570134a59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Wizard_Staff.prefab using Guid(d2ea171a0f130f246bf1206570134a59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e77b59184e35a308a18ae9c6fd617270') in 0.0962541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@MagicAttackOmnidirectionals.controller
+  artifactKey: Guid(9a7ac59f625f7bb4b8ad545a8da9dcf3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/AnimatorControllers/HumanM@MagicAttackOmnidirectionals.controller using Guid(9a7ac59f625f7bb4b8ad545a8da9dcf3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '02d4fa22abc40df5ebf7588b2c71a28f') in 0.0504771 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_Left [RM].fbx
+  artifactKey: Guid(b10e0854f55fb2d46947503ce0651994) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_Left [RM].fbx using Guid(b10e0854f55fb2d46947503ce0651994) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3a1cf6b4c412764608ad0b62520efff') in 0.3878305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_ForwardRight [RM].fbx
+  artifactKey: Guid(78cf87d23cc6a1547af79ad81e510c5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_ForwardRight [RM].fbx using Guid(78cf87d23cc6a1547af79ad81e510c5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '40176677f6f25d5c2c204433aff393e6') in 0.2091961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_ForwardRight - 1H.overrideController
+  artifactKey: Guid(e3e870018687da44c9a16b37373315bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_ForwardRight - 1H.overrideController using Guid(e3e870018687da44c9a16b37373315bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3907a33ed707901ee0f1f96581cfbc0b') in 0.0594827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H01.fbx
+  artifactKey: Guid(a3b2bd75dc433e742844e9c7e0ecb01e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H/HumanM@Attack2H01.fbx using Guid(a3b2bd75dc433e742844e9c7e0ecb01e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b5a8330695bb7dca8992c14dcfe0d5fa') in 0.0746567 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanF@ObjectGripShoulder01_R.fbx
+  artifactKey: Guid(855d2ef280d7b2143bae774a3fe45259) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanF@ObjectGripShoulder01_R.fbx using Guid(855d2ef280d7b2143bae774a3fe45259) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd1476c603e8716f75ce9f41c126a1f14') in 0.1152729 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Sparks.mat
+  artifactKey: Guid(0d1c254bb6548684cabdf22b05d65cd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Sparks.mat using Guid(0d1c254bb6548684cabdf22b05d65cd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ab2388dca49189cef34fafecd15ae4d4') in 0.019023 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@Run_Left - 2H.controller
+  artifactKey: Guid(a945331a5d20a6e43a09873bb00d5536) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@Run_Left - 2H.controller using Guid(a945331a5d20a6e43a09873bb00d5536) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f99b3a7da99bc01baf001584bbccf16') in 0.0306651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@WeaponHold2H01.fbx
+  artifactKey: Guid(3d694a1e4e41a3346b76b6f2a46a6037) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Masked Poses/HumanM@WeaponHold2H01.fbx using Guid(3d694a1e4e41a3346b76b6f2a46a6037) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1d3346bd747faef0e2c7852e4710e71e') in 0.3235725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@Combat - Polearm.overrideController
+  artifactKey: Guid(6a3c91662e1e56b47b06da725763f1ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@Combat - Polearm.overrideController using Guid(6a3c91662e1e56b47b06da725763f1ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '01d3a934c91385b23d12a513a229a53f') in 0.1773677 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Shield.prefab
+  artifactKey: Guid(a3ccaea9d8378e04088fd4afec3c2edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Shield.prefab using Guid(a3ccaea9d8378e04088fd4afec3c2edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a2ff568019f1f55547172a02fdf32820') in 0.0735421 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/1H/HumanF@Attack1H01_L.fbx
+  artifactKey: Guid(b3d13322675e10d47aa75892a620c7bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/1H/HumanF@Attack1H01_L.fbx using Guid(b3d13322675e10d47aa75892a620c7bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fffad9cf590620287da64cdcad72e7e2') in 0.0424335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H/HumanM@CombatIdle2H01.fbx
+  artifactKey: Guid(ce335e3672a166b4294bc9de4004a190) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/2H/HumanM@CombatIdle2H01.fbx using Guid(ce335e3672a166b4294bc9de4004a190) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07caa54e1be5abddc95c16606fcae290') in 0.0789874 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingEnter01.fbx
+  artifactKey: Guid(2f6016e9e7e6ff247b2c268a733fe053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingEnter01.fbx using Guid(2f6016e9e7e6ff247b2c268a733fe053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd3e7ac2322c3a76135621e5d4cb487d6') in 0.0536601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@Run_BackwardRight - 1H.controller
+  artifactKey: Guid(ddc42596ee706074094576201d86b648) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@Run_BackwardRight - 1H.controller using Guid(ddc42596ee706074094576201d86b648) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c45c5e187b3689197d93a85758e5fdd7') in 0.0165056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Models
+  artifactKey: Guid(348fc28ca0ac6254bb682bcad6b39d4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Models using Guid(348fc28ca0ac6254bb682bcad6b39d4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8530d62022a94230dbe8e153df895668') in 0.0147676 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_BackwardRight [RM].fbx
+  artifactKey: Guid(815cadadb5a883e4d86a6114fab02125) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/RootMotion/HumanF@StrafeRun01_BackwardRight [RM].fbx using Guid(815cadadb5a883e4d86a6114fab02125) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '175305f0823e09f01ca6429faff39109') in 0.0579916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_Right - 1H.overrideController
+  artifactKey: Guid(8aedf445eec6b844aa475e2eafe79247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@Run_Right - 1H.overrideController using Guid(8aedf445eec6b844aa475e2eafe79247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '057bdfcacb8482c53f169c04a33f0816') in 0.2899381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity
+  artifactKey: Guid(ce3e69448e8bbb64fb69fb2bffb86b01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity using Guid(ce3e69448e8bbb64fb69fb2bffb86b01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '67ab09e3295075b054206cbb5eefa755') in 0.5607002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@Run_Forward - Polearm.overrideController
+  artifactKey: Guid(99b5d57ce69490a4289aaba337fb6784) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/Polearm/HumanF@Run_Forward - Polearm.overrideController using Guid(99b5d57ce69490a4289aaba337fb6784) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '63ad702793fbfc26cdf83eca5901e871') in 0.0467983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_BackwardRight - Polearm.controller
+  artifactKey: Guid(4035090e568132f4c8d4b025ffad5737) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_BackwardRight - Polearm.controller using Guid(4035090e568132f4c8d4b025ffad5737) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '951c64156d0458f90951c4161d1ce1ab') in 0.0127999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/HumanF@Death01.fbx
+  artifactKey: Guid(b09be4f98e05fa7489d148a376fc0f1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/HumanF@Death01.fbx using Guid(b09be4f98e05fa7489d148a376fc0f1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0610a6df2c1ed76a2f89aee0b5c3aea6') in 0.0647768 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Polearm.prefab
+  artifactKey: Guid(0d1dc15b702800b41900704ee66dac39) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanF_Dummy_Red - Polearm.prefab using Guid(0d1dc15b702800b41900704ee66dac39) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2945c97fcca0f2a82d4d3e0e7518618f') in 0.213566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 252
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@Run_Backward - 2H.controller
+  artifactKey: Guid(69ce34bcce82b944ebc4c670514ef27c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/2H/HumanM@Run_Backward - 2H.controller using Guid(69ce34bcce82b944ebc4c670514ef27c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c5a893e0995ea7c1003d4036ed0d6635') in 0.0164958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/2H/HumanF@Attack2H01.fbx
+  artifactKey: Guid(48fa84abc2c3a744e8561044d83beb93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/2H/HumanF@Attack2H01.fbx using Guid(48fa84abc2c3a744e8561044d83beb93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd59f931f091afdea74b9d54b351e560a') in 0.0584414 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Polearm
+  artifactKey: Guid(80a8ce3e0febbd04fb2e7559379e7f2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Polearm using Guid(80a8ce3e0febbd04fb2e7559379e7f2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2f2f9b8658b4c0fbd502b1259bc529f3') in 0.0122856 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Idles/HumanF@Idle02.fbx
+  artifactKey: Guid(24b1b054ed689e44ba553f9841ebca06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Idles/HumanF@Idle02.fbx using Guid(24b1b054ed689e44ba553f9841ebca06) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c99099013d7d06183447340b30dccf28') in 0.8599282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Halberd.obj
+  artifactKey: Guid(8e3f9819ce0c3594fa71f43ca69b9f33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Halberd.obj using Guid(8e3f9819ce0c3594fa71f43ca69b9f33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2760f9ddcac14dc00ad42441ee605988') in 0.0773602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Cutlass.prefab
+  artifactKey: Guid(e7cf8fc921d943540b0d8cb2503f0e73) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Cutlass.prefab using Guid(e7cf8fc921d943540b0d8cb2503f0e73) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '199e5fef154d041598b6598fcda567ea') in 0.0823662 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@RunStrafe01_ForwardLeft - 2H.overrideController
+  artifactKey: Guid(b4dcd2fc1e9c70048a05bbca09c35c3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@RunStrafe01_ForwardLeft - 2H.overrideController using Guid(b4dcd2fc1e9c70048a05bbca09c35c3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be20c5ef7e059d0ffcc2c3805fcf2dcf') in 0.3038206 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Macuahuitl.prefab
+  artifactKey: Guid(eaab48870db4bdd4980c25a53f0fbbd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Macuahuitl.prefab using Guid(eaab48870db4bdd4980c25a53f0fbbd4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9607b004d14a9383cd248a2c14ee7b9d') in 0.1264794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab
+  artifactKey: Guid(d3d5ca4218064c9409f393d50024f394) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab using Guid(d3d5ca4218064c9409f393d50024f394) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '42da789b4ef54aecb25185b2b4418d4a') in 0.1293377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Textures
+  artifactKey: Guid(76cb7b1116936ef4e8a18f0238c9710c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Textures using Guid(76cb7b1116936ef4e8a18f0238c9710c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '27cf0d56cfc3f2c3b8e2ac979296c401') in 0.0123001 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Scenes
+  artifactKey: Guid(f705f058f433e8b4ca168179df399477) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Scenes using Guid(f705f058f433e8b4ca168179df399477) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f3e4332cf69a4ed2ae977cddc2af1a39') in 0.0141319 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Crossbow.prefab
+  artifactKey: Guid(ba9444785a863ca47881cca5fa874378) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Crossbow.prefab using Guid(ba9444785a863ca47881cca5fa874378) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95fd01b820274e976966fd2592f29665') in 0.0240071 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Crossbow.obj
+  artifactKey: Guid(e76970b9f438d9147b942367d64d3ac3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Crossbow.obj using Guid(e76970b9f438d9147b942367d64d3ac3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4898d65033f15dfee8770affd56ec704') in 0.0184665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Great_Sword.obj
+  artifactKey: Guid(a59513c76a526e947b218a0dd4832f0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Great_Sword.obj using Guid(a59513c76a526e947b218a0dd4832f0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '80ace2e92545907217504893660dcab9') in 0.111224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Macuahuitl.prefab
+  artifactKey: Guid(eaab48870db4bdd4980c25a53f0fbbd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Macuahuitl.prefab using Guid(eaab48870db4bdd4980c25a53f0fbbd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b09efd16e4a95021b138f5cb52beaf4f') in 0.0197548 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Kopesh.obj
+  artifactKey: Guid(ac095c4c743ee944a987dae659c4d253) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Kopesh.obj using Guid(ac095c4c743ee944a987dae659c4d253) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fcb3ad5059dc1ea0e0b6126c143a7432') in 0.0628748 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab
+  artifactKey: Guid(be87bab05fc86864c83940a0439dd5c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/War_Hammer.prefab using Guid(be87bab05fc86864c83940a0439dd5c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49c9f5cddbcde91334600ad226647fb1') in 0.0409647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bone_Shiv.prefab
+  artifactKey: Guid(5857e8b84a9e3234a890467436f675e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bone_Shiv.prefab using Guid(5857e8b84a9e3234a890467436f675e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72cea030c72226308f227d9d4e931c3a') in 0.0322263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Broadhead_Arrow.obj
+  artifactKey: Guid(c318b8a00505f02469d5499042b7acb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Broadhead_Arrow.obj using Guid(c318b8a00505f02469d5499042b7acb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b1842765691bcd8a2976c60aef40a7b') in 0.0179329 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Blunt_Arrow.obj
+  artifactKey: Guid(8749464cc8dac24448ff2fe202a41431) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Blunt_Arrow.obj using Guid(8749464cc8dac24448ff2fe202a41431) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '406f49a1347240d62ace43d291bd3fc3') in 0.0923537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Offset_Sword.obj
+  artifactKey: Guid(c207258633faf524b85ec54b1fc3e607) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Offset_Sword.obj using Guid(c207258633faf524b85ec54b1fc3e607) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f7993b524c218e6b3e5840655d315858') in 0.1985963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Offset_Sword.prefab
+  artifactKey: Guid(e188a7580202ce2489a44b3c2cc48150) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Offset_Sword.prefab using Guid(e188a7580202ce2489a44b3c2cc48150) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a9c5d7cfb286e8aa8c17661462e04bdc') in 0.1481025 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Dagger.prefab
+  artifactKey: Guid(ad216bf5905aa1a43a4677d504a4c58b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Dagger.prefab using Guid(ad216bf5905aa1a43a4677d504a4c58b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd96ad43ed80991be389fae2ad5982855') in 0.0432766 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Kopesh.prefab
+  artifactKey: Guid(254899133586cec4fb8844f03e8f4661) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Kopesh.prefab using Guid(254899133586cec4fb8844f03e8f4661) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2337864ab1c95e30facfe4f6649b1603') in 0.2719157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Flared_Spear.obj
+  artifactKey: Guid(91fe1031c43dea74387f7f42c28f013a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Flared_Spear.obj using Guid(91fe1031c43dea74387f7f42c28f013a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd44d9f71f83cbbda6f18b5ad8c994e77') in 0.0230251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)
+  artifactKey: Guid(f4a89d6b4eb740b42beb086b68b58d43) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged) using Guid(f4a89d6b4eb740b42beb086b68b58d43) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a97188ae9f6d6166bc74a1e18ebd91ce') in 0.0157171 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes
+  artifactKey: Guid(e9e82d3d9851dda448239ec2e7d3a1cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes using Guid(e9e82d3d9851dda448239ec2e7d3a1cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04219dc5772ccb7e49e32fdcb9b08f65') in 0.1514996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Pebble.obj
+  artifactKey: Guid(21b661fd215335e4bb3f35ea43e6afc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Pebble.obj using Guid(21b661fd215335e4bb3f35ea43e6afc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bcf5a8e7abf885648bc8d3598137d747') in 0.0166249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Orc_Sword.prefab
+  artifactKey: Guid(c42203bdd88070445b5786115cda4e46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Orc_Sword.prefab using Guid(c42203bdd88070445b5786115cda4e46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4040b75f97d297dc02e576c9cb5dea29') in 0.035862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_Forward - 2H.overrideController
+  artifactKey: Guid(8beea1dde22bee24aa9b7b6379c03a44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/2H/HumanF@Run_Forward - 2H.overrideController using Guid(8beea1dde22bee24aa9b7b6379c03a44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ba7d0f4d8ad4c40ad13ddc96ebd9195a') in 0.1684501 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Wizard_Staff.obj
+  artifactKey: Guid(adfe339761f046540ad30e0872969c5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Wizard_Staff.obj using Guid(adfe339761f046540ad30e0872969c5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8985c4ad9bc3558a657a9981f24a96e8') in 0.0187909 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Kriegmesser.obj
+  artifactKey: Guid(db739e180f9b67a4d91621fb645c607f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Kriegmesser.obj using Guid(db739e180f9b67a4d91621fb645c607f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2c5c8d9479d3b31f10dd60261e8dac8a') in 0.0174655 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right [RM].fbx
+  artifactKey: Guid(8296dab082eb77948ab45344c6a09bcd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right [RM].fbx using Guid(8296dab082eb77948ab45344c6a09bcd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e006a59612764f2fbfd34799f3f56c8f') in 0.1057299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_ForwardLeft.fbx
+  artifactKey: Guid(3a4cf5e04ded562489d1c3b2da8c2d7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_ForwardLeft.fbx using Guid(3a4cf5e04ded562489d1c3b2da8c2d7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2079a07853066155ebcec6dd0a50ebfc') in 0.1674887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01.fbx
+  artifactKey: Guid(2035f8d45874b4e47a2c15ea2fa026fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01.fbx using Guid(2035f8d45874b4e47a2c15ea2fa026fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5695a2aca1fe3a674807dc1a240d62fc') in 0.0866334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Fall01.controller
+  artifactKey: Guid(f6a7e0442553cad4ca39c8df29411dc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Fall01.controller using Guid(f6a7e0442553cad4ca39c8df29411dc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5eff00e617276c704c9d1f6bcae504ec') in 0.1694485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_ForwardRight.controller
+  artifactKey: Guid(634ba9c616bbff2429fa6d79d25390e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_ForwardRight.controller using Guid(634ba9c616bbff2429fa6d79d25390e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f9a628628f29d66f26c11ce781a09da') in 0.171665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Run01_Forward.controller
+  artifactKey: Guid(54b97aa90e8bf7d49981d3dc9a71582f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Run01_Forward.controller using Guid(54b97aa90e8bf7d49981d3dc9a71582f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5d1751290ab0afde9b09d600ce54360a') in 0.1820582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_ForwardRight [RM].fbx
+  artifactKey: Guid(abf537a4b09f6af4ebaa70cbfbbb3353) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_ForwardRight [RM].fbx using Guid(abf537a4b09f6af4ebaa70cbfbbb3353) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8e3fcdad0d65872fd97e443ccc8b7fe') in 0.3970715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_BackwardLeft.controller
+  artifactKey: Guid(06c49bcaab16ee64286ab7119dc8b645) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_BackwardLeft.controller using Guid(06c49bcaab16ee64286ab7119dc8b645) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95ab95c23def108761133c7199881b0b') in 0.101553 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_Left [RM].fbx
+  artifactKey: Guid(d566567af8d4548409c7a95dc3995977) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_Left [RM].fbx using Guid(d566567af8d4548409c7a95dc3995977) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c6542c173a639a14e8cf44383ca59b4') in 0.0886643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Walk01_BackwardLeft.controller
+  artifactKey: Guid(3568d31851fe3534f8155d8d2657fabf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Walk01_BackwardLeft.controller using Guid(3568d31851fe3534f8155d8d2657fabf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60f76d60afeedfcbbe8ce89453f14d54') in 0.0273215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Social/Conversation/HumanM@Talk01.fbx
+  artifactKey: Guid(5277e5180e302184fb73653674a14c85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Social/Conversation/HumanM@Talk01.fbx using Guid(5277e5180e302184fb73653674a14c85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1141a26bad2940e9e2090233752db2c3') in 0.2833983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Run01_ForwardRight.controller
+  artifactKey: Guid(a88929c33e2ee094e951a9e838efe857) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Run01_ForwardRight.controller using Guid(a88929c33e2ee094e951a9e838efe857) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '52d2263432b4435cc99439eabceb69ee') in 0.1468309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_BackwardLeft.fbx
+  artifactKey: Guid(5dcc71b9770f2554e8fd3ea0d6c1e1f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_BackwardLeft.fbx using Guid(5dcc71b9770f2554e8fd3ea0d6c1e1f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8ab7aff7f68fa8c94b0e510d078f41a1') in 0.0206463 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Jump/HumanF@Jump01 [RM] - Begin.fbx
+  artifactKey: Guid(c8115ddbaf422d84bba45d0cc5d9fc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Jump/HumanF@Jump01 [RM] - Begin.fbx using Guid(c8115ddbaf422d84bba45d0cc5d9fc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd3df2d1c3f92ffa39a279172879860e2') in 0.1121937 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Jump01 [RM].controller
+  artifactKey: Guid(2041c0db49de8e94ea644176ce03232c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Jump01 [RM].controller using Guid(2041c0db49de8e94ea644176ce03232c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e3347b5a844f5f926460405c70a58916') in 0.098067 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Walk01_BackwardRight.controller
+  artifactKey: Guid(7a3a1a963edf08a4692c8f97844d0f9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Walk01_BackwardRight.controller using Guid(7a3a1a963edf08a4692c8f97844d0f9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1c4f4597d75925bcd4ad4cca292792e') in 0.1972225 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Sprint/HumanF@Sprint01_Left.fbx
+  artifactKey: Guid(c0a52d9cd6720ec40813f0232613e371) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Sprint/HumanF@Sprint01_Left.fbx using Guid(c0a52d9cd6720ec40813f0232613e371) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95b49df38ee5ea4beba977af0554ff15') in 0.1049525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Turn01_Left [RM].controller
+  artifactKey: Guid(f336e8e5a2d27c34f943defd29bbaee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Turn01_Left [RM].controller using Guid(f336e8e5a2d27c34f943defd29bbaee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9d17069ae2b64733c8149ecb09b0bb26') in 0.0311471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_BackwardRight.controller
+  artifactKey: Guid(50ffa223b60736b49985f93cf2a0a2bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Run01_BackwardRight.controller using Guid(50ffa223b60736b49985f93cf2a0a2bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '55e7a1ef25263abaa963eb499838a624') in 0.0497062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_BackwardRight [RM].fbx
+  artifactKey: Guid(9a4f86a2229f88c4092c9a51a307198e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_BackwardRight [RM].fbx using Guid(9a4f86a2229f88c4092c9a51a307198e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ece7c3c696c15a6e8eba773d4cffc7f8') in 0.1028226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_ForwardRight [RM].fbx
+  artifactKey: Guid(954b6bbde5b5f5a46bb68711335f9f90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_ForwardRight [RM].fbx using Guid(954b6bbde5b5f5a46bb68711335f9f90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3eded6e40203e02755e41256c5e3cc0d') in 0.0431313 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Talking.controller
+  artifactKey: Guid(bfa5422f1f4836f4e8693d7ca039c09c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Talking.controller using Guid(bfa5422f1f4836f4e8693d7ca039c09c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cb71e226f82edd4f8e5684688bfe88b5') in 0.0784898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 [RM] - Land.fbx
+  artifactKey: Guid(fa72f21fa809c0542b384cb2889e901e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 [RM] - Land.fbx using Guid(fa72f21fa809c0542b384cb2889e901e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9b0a3b87a2e08a45c89ab8ed052e3695') in 0.1245921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_ForwardLeft [RM].fbx
+  artifactKey: Guid(51df1b7fbbe387f48a57bce2e93100b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_ForwardLeft [RM].fbx using Guid(51df1b7fbbe387f48a57bce2e93100b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '84f7bc3c6d1964d898f864546769fee8') in 0.0321566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Textures/Riol_Normal.png
+  artifactKey: Guid(128bcc3987b7b0444aa9118f026e458e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/CharacterAsset/LowpolyCharacterRio/Textures/Riol_Normal.png using Guid(128bcc3987b7b0444aa9118f026e458e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b6e6a6b8972dde82541b2af494a7c49c') in 0.0349924 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Walk01_Right.controller
+  artifactKey: Guid(9a1c467f49c89fb40a3d7a3048d6c412) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Walk01_Right.controller using Guid(9a1c467f49c89fb40a3d7a3048d6c412) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9d416ea87b016f0b70600b51282683c3') in 0.068839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_ForwardLeft.fbx
+  artifactKey: Guid(f1c72df816110fc4394d0e781c72bc31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_ForwardLeft.fbx using Guid(f1c72df816110fc4394d0e781c72bc31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '87573a7318efb48fe39a460acb96b5a6') in 0.0595856 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 - Begin.fbx
+  artifactKey: Guid(b1844fbe628f5bf4ab29e6c68912a708) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 - Begin.fbx using Guid(b1844fbe628f5bf4ab29e6c68912a708) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd46c1d79ef8c6e6ce23e3c1b7996de23') in 0.2423188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Sprint01_ForwardLeft.controller
+  artifactKey: Guid(46979143c4bc73f47a6b7942832af2f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanM@Sprint01_ForwardLeft.controller using Guid(46979143c4bc73f47a6b7942832af2f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3a3dfe8102bbbf6a38ef45a2a973f9c5') in 0.2147353 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Jump/HumanF@Fall01.fbx
+  artifactKey: Guid(73f1e892de373654ea6e3fff3ca15f76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Jump/HumanF@Fall01.fbx using Guid(73f1e892de373654ea6e3fff3ca15f76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e8fe6b6ea1aa8495027c61b402db0ef6') in 0.3825156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Right [RM].fbx
+  artifactKey: Guid(793ed774c3ee38a45bea52043777b72e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Right [RM].fbx using Guid(793ed774c3ee38a45bea52043777b72e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65731b76943d67dba7d05ae983157ad0') in 0.576623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Human Basic Motions - Unity Demo Scene.unity
+  artifactKey: Guid(cc778ff8e7d7b874d9ef5cf06279e322) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Human Basic Motions - Unity Demo Scene.unity using Guid(cc778ff8e7d7b874d9ef5cf06279e322) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd20b32116d9234de56f86f5c0f98ebc8') in 0.2498417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Sprint01_ForwardRight.controller
+  artifactKey: Guid(70835a262512c684da90def89a1e688c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Sprint01_ForwardRight.controller using Guid(70835a262512c684da90def89a1e688c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '950f5187e6164701e39886740787c662') in 0.159192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Materials/HumanAnimations_Dummy-Orange.mat
+  artifactKey: Guid(df81ddc38bae7e945a835735059fe898) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Materials/HumanAnimations_Dummy-Orange.mat using Guid(df81ddc38bae7e945a835735059fe898) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7184185c56c8b9cd8e56f73d9680eae') in 0.0951797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_Forward [RM].fbx
+  artifactKey: Guid(9259db9271971e54ab8991d4aa53aae2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_Forward [RM].fbx using Guid(9259db9271971e54ab8991d4aa53aae2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4b206d4d4ace33f4f64a9306ef45f711') in 0.0478631 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Sprint01_ForwardLeft.controller
+  artifactKey: Guid(2c7117c9fecccdb4aa848779f6a91d9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Sprint01_ForwardLeft.controller using Guid(2c7117c9fecccdb4aa848779f6a91d9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '60363af72199c59dc304eafb76c62d83') in 0.0206812 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Walk01_ForwardLeft.controller
+  artifactKey: Guid(cbf5aec599b6b544090aa718a1af727b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/AnimatorControllers/HumanF@Walk01_ForwardLeft.controller using Guid(cbf5aec599b6b544090aa718a1af727b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c22dcef8d5359ce00eab8fb5392b2fb7') in 0.0159785 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Scenes/Weapons_Overview.unity
+  artifactKey: Guid(bb8c757ad881cc84e8e7a8801351e503) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Scenes/Weapons_Overview.unity using Guid(bb8c757ad881cc84e8e7a8801351e503) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '79a1c8838d3a79ff4db6b685cdf327e5') in 0.042926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Human_MageHat.fbx
+  artifactKey: Guid(68fa72d0b9b8a594b8de68adc0312f2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Human_MageHat.fbx using Guid(68fa72d0b9b8a594b8de68adc0312f2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a6834d8f58a354339ebfbab3faa53294') in 0.0200287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Seal.mat
+  artifactKey: Guid(f38b25c7f748fd446b01d3d85cfc3457) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Heal_Seal.mat using Guid(f38b25c7f748fd446b01d3d85cfc3457) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '430aa0dfb0e1cd51771b4d8e59d0fac3') in 0.018208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call/HumanM@MagicAttackCall1H01_L - Cast.fbx
+  artifactKey: Guid(8d3c95e724e453047940371ad39c4153) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Call/HumanM@MagicAttackCall1H01_L - Cast.fbx using Guid(8d3c95e724e453047940371ad39c4153) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '43fde61759793f8c4e05c4c7853cbac3') in 0.1344805 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Dagger.prefab
+  artifactKey: Guid(90e49dcb8d4095d499a8c16d9fd770a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Dagger.prefab using Guid(90e49dcb8d4095d499a8c16d9fd770a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6ee2a2dc5513e2a310067aee27eca974') in 0.0784324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_L.fbx
+  artifactKey: Guid(c817d2bc0a7ac96498d32fa36a62bd88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_L.fbx using Guid(c817d2bc0a7ac96498d32fa36a62bd88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '224f23b9f84068f7eac69adab179b3a1') in 0.0324103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingIdle01.fbx
+  artifactKey: Guid(e3e6bf58062e7b142a3ac6cda8eda124) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingIdle01.fbx using Guid(e3e6bf58062e7b142a3ac6cda8eda124) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7c449c02bc8403aef9fa9ee33c996317') in 0.0285356 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_ForwardRight - Polearm.controller
+  artifactKey: Guid(82517993520f4db48952b2ecff30f5ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/Polearm/HumanM@RunStrafe01_ForwardRight - Polearm.controller using Guid(82517993520f4db48952b2ecff30f5ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '29c90a59c967718e6a6d2f91ffcbba44') in 0.020246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@RunStrafe01_BackwardLeft - 1H.overrideController
+  artifactKey: Guid(92af66bb3d1ea2f4892d20477b9dafd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Female/1H/HumanF@RunStrafe01_BackwardLeft - 1H.overrideController using Guid(92af66bb3d1ea2f4892d20477b9dafd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0aa9d5569a8a1c89e21ccccc13f7b1f') in 0.0532917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Scene/rpgpp_lt_scene_1.0.unity
+  artifactKey: Guid(d2809ab9b90eea7419d8d90d4c505d35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LocationStuff/MainLocationAssets/Scene/rpgpp_lt_scene_1.0.unity using Guid(d2809ab9b90eea7419d8d90d4c505d35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '67e811e1d8906e43f6f40857baa871b1') in 0.0815871 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Models/Human_Polearm.fbx
+  artifactKey: Guid(67dca66dcdf72574e89f49787f79655f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Models/Human_Polearm.fbx using Guid(67dca66dcdf72574e89f49787f79655f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '11efaa748e00d9664a08b8c75ef9a05b') in 0.0240017 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/HumanF@StrafeRun01_BackwardLeft.fbx
+  artifactKey: Guid(d4ea2ec9518f92442a0c1c2ab0dc9780) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Strafe/StrafeRun/HumanF@StrafeRun01_BackwardLeft.fbx using Guid(d4ea2ec9518f92442a0c1c2ab0dc9780) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b316f6a449ca9e9abdbb6392d77b84bd') in 0.2050952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Leaf_Blade.prefab
+  artifactKey: Guid(9a4f947eaa2dd8e4aaf05ac434320c9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Leaf_Blade.prefab using Guid(9a4f947eaa2dd8e4aaf05ac434320c9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ceb941c3624a823d429e68988addd6bf') in 0.1856169 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Ice.prefab
+  artifactKey: Guid(ca9ff8d9a7cfbd24a9968357a2fb9b59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Ice.prefab using Guid(ca9ff8d9a7cfbd24a9968357a2fb9b59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca57268bf1710dce853a18b749d8f93e') in 0.3230633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 63
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_ForwardLeft.fbx
+  artifactKey: Guid(cdb2264de10c42b4799822b736b5de9c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Movement/Run/HumanF@Run01_ForwardLeft.fbx using Guid(cdb2264de10c42b4799822b736b5de9c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2a0c30bc5ce0706b5f2de10715475367') in 0.02588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Strafe/StrafeRun/HumanM@StrafeRun01_ForwardRight.fbx
+  artifactKey: Guid(81cf46b9928206f44bd3947c9cd9c9b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Strafe/StrafeRun/HumanM@StrafeRun01_ForwardRight.fbx using Guid(81cf46b9928206f44bd3947c9cd9c9b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7fb162ff200a3feb61822b7864f1f73e') in 0.0463526 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Lightning03.mat
+  artifactKey: Guid(9b65f025389653146b9af19bf82b7006) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Materials/Spells/HumanSpellcastingAnimations_Spell_Lightning03.mat using Guid(9b65f025389653146b9af19bf82b7006) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a4e44bae7385947103e9ad3e6a48b90d') in 0.0156069 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab
+  artifactKey: Guid(d3d5ca4218064c9409f393d50024f394) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab using Guid(d3d5ca4218064c9409f393d50024f394) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4eb8340692b8ddbfef5784991e06d09a') in 0.0333796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Great_Sword.prefab
+  artifactKey: Guid(3a078232abb58e049ac7e99e15aa5575) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Great_Sword.prefab using Guid(3a078232abb58e049ac7e99e15aa5575) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea4c30839ac246c8f2e92173c5b0c548') in 0.0160478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Strafe/StrafeRun/RootMotion/HumanM@StrafeRun01_ForwardLeft [RM].fbx
+  artifactKey: Guid(2431b52709a0d734fa4e4d802989192f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Strafe/StrafeRun/RootMotion/HumanM@StrafeRun01_ForwardLeft [RM].fbx using Guid(2431b52709a0d734fa4e4d802989192f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '927060c7b73629c7d47d74d34b783215') in 0.0977299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Big_Rock.obj
+  artifactKey: Guid(8e71ada036ebdbe4fb10b443d2935af1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/Big_Rock.obj using Guid(8e71ada036ebdbe4fb10b443d2935af1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3358b66119f672ceff6bcf0fa958556e') in 0.283356 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@RunStrafe01_BackwardRight - 1H.controller
+  artifactKey: Guid(3ef5970b1607e1441af548e9b714b673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@RunStrafe01_BackwardRight - 1H.controller using Guid(3ef5970b1607e1441af548e9b714b673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0d5208f5e60cbe30a65eaf0500acd57') in 0.0185297 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@Combat - Sword and Shield.controller
+  artifactKey: Guid(d4176e2452e42014e8781c3984967dfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/AnimatorControllers/Male/1H/HumanM@Combat - Sword and Shield.controller using Guid(d4176e2452e42014e8781c3984967dfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8a76cfed966126dc2bb7f0537eae30cc') in 0.0245562 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 27
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Lightning_Ground.fbx
+  artifactKey: Guid(cac54e85c70b81b4686becadc5bf7afa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Models/Spells/Human_Spell_Lightning_Ground.fbx using Guid(cac54e85c70b81b4686becadc5bf7afa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '18f1545f96997bd5922273897e93aa08') in 0.298222 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Directional/HumanF@MagicAttackDirect1H01_L.fbx
+  artifactKey: Guid(84ee600ac7a22a240869f0119230d93b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Female/Combat/Spellcasting/MagicAttacks/Directional/HumanF@MagicAttackDirect1H01_L.fbx using Guid(84ee600ac7a22a240869f0119230d93b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9a3cf5bc554f2fe43d03c5d7b2024d7c') in 0.0758713 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 120
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/War_Hammer.obj
+  artifactKey: Guid(5dd654aaebaff6642b0c8bba700213de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Meshes/War_Hammer.obj using Guid(5dd654aaebaff6642b0c8bba700213de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a03c72dd609fcf6e29ac2c9c670e6b5') in 0.1349385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

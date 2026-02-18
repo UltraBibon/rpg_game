@@ -1,0 +1,853 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.7f1 (696ec25a53d1) revision 6909634'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" at "2026-02-18T08:02:15.0926161Z"
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 8101 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-02-18T08:02:15Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker8
+-projectPath
+D:/Projects/NEWRPG
+-logFile
+Logs/AssetImportWorker8.log
+-srvPort
+53329
+-licensingIpc
+LicenseClient-lEs7G-RmNHOzUrQG83ZyQ
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Projects/NEWRPG
+D:/Projects/NEWRPG
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [12584]  Target information:
+
+Player connection [12584]  * "[IP] 10.112.15.7 [Port] 0 [Flags] 2 [Guid] 1329495925 [EditorId] 1329495925 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-9I4GV0U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12584] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12584] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 1140.28 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.7f1 (696ec25a53d1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projects/NEWRPG/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              ca8545482f7c4c878fca5b7d6107ec74
+  Correlation Id:          4136993d71b9b7261671a5ee281f2977
+  External correlation Id: 4067972308148476604
+  Machine Id:              vsX5iN7liXwqaW4NKCI9O5iRKBU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ" (connect: 0.00s, validation: 0.25s, handshake: 1.98s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lEs7G-RmNHOzUrQG83ZyQ-notifications" at "2026-02-18T08:02:17.3274194Z"
+[Licensing::Module] Licensing Background thread has ended after 2.24s
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1660 (ID=0x2184)
+    Vendor:   NVIDIA
+    VRAM:     5966 MB
+    Driver:   32.0.15.8115
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56628
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 10170851685755-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.010540 seconds.
+- Loaded All Assemblies, in  3.153 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 1498 ms
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.124 seconds
+Domain Reload Profiling: 5273ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (1710ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (1133ms)
+		LoadAssemblies (228ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1128ms)
+			TypeCache.Refresh (1126ms)
+				TypeCache.ScanAssembly (889ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (2125ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2076ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1608ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (80ms)
+			ProcessInitializeOnLoadAttributes (198ms)
+			ProcessInitializeOnLoadMethodAttributes (186ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  5.794 seconds
+Refreshing native plugins compatible for Editor in 178.42 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  6.913 seconds
+Domain Reload Profiling: 12703ms
+	BeginReloadAssembly (210ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (5482ms)
+		LoadAssemblies (4628ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (977ms)
+			TypeCache.Refresh (905ms)
+				TypeCache.ScanAssembly (879ms)
+			BuildScriptInfoCaches (58ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (6914ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2364ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (37ms)
+			SetLoadedEditorAssemblies (12ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (2074ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.43 seconds
+Refreshing native plugins compatible for Editor in 1.94 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6221 unused Assets / (4.2 MB). Loaded Objects now: 7025.
+Memory consumption went from 149.7 MB to 145.6 MB.
+Total: 9.000400 ms (FindLiveObjects: 0.676400 ms CreateObjectMapping: 0.892000 ms MarkObjects: 5.086000 ms  DeleteObjects: 2.345300 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 519550.874609 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab
+  artifactKey: Guid(d3d5ca4218064c9409f393d50024f394) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Anvil_Hammer.prefab using Guid(d3d5ca4218064c9409f393d50024f394) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '4b04275b3df2bdc8c2116720cf7d6d12') in 1.7758081 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Dagger.prefab
+  artifactKey: Guid(ad216bf5905aa1a43a4677d504a4c58b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Dagger.prefab using Guid(ad216bf5905aa1a43a4677d504a4c58b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '37e911670f87379ffd59680fc7ea8f5a') in 0.4776979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Crossbow.prefab
+  artifactKey: Guid(ba9444785a863ca47881cca5fa874378) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Crossbow.prefab using Guid(ba9444785a863ca47881cca5fa874378) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '5bb6358bf07397b3041e3a7118763c0a') in 1.7534473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_04.prefab
+  artifactKey: Guid(f0c16f0ea935ea64297ca1d4d55d9746) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_04.prefab using Guid(f0c16f0ea935ea64297ca1d4d55d9746) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '9ff8587b7414b3a6dab402a905798239') in 0.7528226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_jug_01.prefab
+  artifactKey: Guid(957bb31991bce1640a18d0a109c71f3d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_jug_01.prefab using Guid(957bb31991bce1640a18d0a109c71f3d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '8eaffb1c190b58d62358b17c7470b06f') in 0.7770181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_02b.prefab
+  artifactKey: Guid(74a2d3b7b534b064fa056b98d5ea224f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Wood/rpgpp_lt_log_wood_02b.prefab using Guid(74a2d3b7b534b064fa056b98d5ea224f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '3d4c26e40d20199e7afd96165650fd26') in 0.6087348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_03.prefab
+  artifactKey: Guid(c60edd51c065ceb46b345849a03bc106) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Tree_03.prefab using Guid(c60edd51c065ceb46b345849a03bc106) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'a48eada382e515a6f5402e020cbbafc1') in 0.37289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Bush_02.prefab
+  artifactKey: Guid(b71b0f8d2f881c743a85228f3030d1cb) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Bush_02.prefab using Guid(b71b0f8d2f881c743a85228f3030d1cb) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '06c8742bd3464a9c45c9982f37847a52') in 0.2731154 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bow.prefab
+  artifactKey: Guid(0018e882e5efb0049afb602293ca146d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Bow.prefab using Guid(0018e882e5efb0049afb602293ca146d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '6927676daafc18305916e951f8fc7d71') in 0.15531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_basket_02.prefab
+  artifactKey: Guid(0142f3c733813684c863b6c7dac15927) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_basket_02.prefab using Guid(0142f3c733813684c863b6c7dac15927) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '6c6c072c86c75b04d6e71f6aa97d75b0') in 0.4766331 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_01b.prefab
+  artifactKey: Guid(f47bee7c446f0a9459129aefd30faa00) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_01b.prefab using Guid(f47bee7c446f0a9459129aefd30faa00) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '2397b41480a89650df9dbe489c67c6fc') in 0.5070395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_stones_01.prefab
+  artifactKey: Guid(71664e096e30ad2478110359d066f361) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_stones_01.prefab using Guid(71664e096e30ad2478110359d066f361) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'f5a5e9c3ad426833796c7b13b3481669') in 0.3374094 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Chairs/rpgpp_lt_chair_01b.prefab
+  artifactKey: Guid(7a77ea810bbc0db4992e500affe32dbf) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Chairs/rpgpp_lt_chair_01b.prefab using Guid(7a77ea810bbc0db4992e500affe32dbf) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '457e93d7b89abec7acd8c238863d0f5f') in 0.4521325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Rock_02.prefab
+  artifactKey: Guid(cebfacc247a640945a2c30b442202fca) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Rock_02.prefab using Guid(cebfacc247a640945a2c30b442202fca) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '451ed19c03c3eaa995526353eebf92a2') in 0.5043862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Shields/rpgpp_lt_shield_wall_01a.prefab
+  artifactKey: Guid(37435aefe5da6f74f8b28c81bb4ffad4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Shields/rpgpp_lt_shield_wall_01a.prefab using Guid(37435aefe5da6f74f8b28c81bb4ffad4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '09af11c2daa42b59b36dc03b6e13af56') in 0.3628627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Prefabs/Flowers_01.prefab
+  artifactKey: Guid(ac8efb728f1fb9b4092c4df591c827ca) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Prefabs/Flowers_01.prefab using Guid(ac8efb728f1fb9b4092c4df591c827ca) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '67f539b65c8c6b6227dc88ceffc3f525') in 0.3159782 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanM_Dummy_Red - Greatsword.prefab
+  artifactKey: Guid(e625906aa3584f2438cf119f0cd401a9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Characters/HumanM_Dummy_Red - Greatsword.prefab using Guid(e625906aa3584f2438cf119f0cd401a9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '52ca34ba25aa3f122cf5f80a22c1ad3b') in 0.6515256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 264
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_vase_03.prefab
+  artifactKey: Guid(338b909ffffbc684daf000e8aec0ce9d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_vase_03.prefab using Guid(338b909ffffbc684daf000e8aec0ce9d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'd9ed27ad6858b04279c3f6fb4510d5f4') in 0.4202636 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Flowers/rpgpp_lt_flower_03.prefab
+  artifactKey: Guid(f71e980e020ab924ebed9a227a648ec8) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Flowers/rpgpp_lt_flower_03.prefab using Guid(f71e980e020ab924ebed9a227a648ec8) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '839a20d4558d3f00c20d2f25b1896fee') in 0.3399076 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_awning_standing_01a.prefab
+  artifactKey: Guid(3e2a66d51eac86540be2bb74dde9e97f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_awning_standing_01a.prefab using Guid(3e2a66d51eac86540be2bb74dde9e97f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'cc18f94c28ae52fe62cea7d444e3368b') in 0.4555972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity
+  artifactKey: Guid(ce3e69448e8bbb64fb69fb2bffb86b01) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity using Guid(ce3e69448e8bbb64fb69fb2bffb86b01) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter)Opening scene 'Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity additively'
+Loaded scene 'Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Human Melee Animations - Unity Demo Scene.unity'
+	Deserialize:            266.760 ms
+	Integration:            18119.863 ms
+	Integration of assets:  0.069 ms
+	Thread Wait Time:       0.031 ms
+	Total Operation Time:   18386.723 ms
+ -> (artifact id: 'd100daa22269479b0f0046d0d1286ff1') in 27.1376592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1756
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_hill_small_02.prefab
+  artifactKey: Guid(6dcae7204dd466c4c862bc640ea7c02e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Terrain/rpgpp_lt_hill_small_02.prefab using Guid(6dcae7204dd466c4c862bc640ea7c02e) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'a0b1ee649a7012a8340856fa9c3afc56') in 0.0512781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rocks_tiny_01.prefab
+  artifactKey: Guid(e1154cf6ac27b2f45b4ae35582e7e363) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Rocks/rpgpp_lt_rocks_tiny_01.prefab using Guid(e1154cf6ac27b2f45b4ae35582e7e363) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '16f069261a0786107eaf9c64e115a671') in 0.0963779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_02a.prefab
+  artifactKey: Guid(e4a3c0459c0676f4a81d72f14ce79673) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Exterior/Wood_path/rpgpp_lt_fence_wood_02a.prefab using Guid(e4a3c0459c0676f4a81d72f14ce79673) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '761cb447a2d419a343282321a766482c') in 0.1322919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Armor_Piercing_Arrow.prefab
+  artifactKey: Guid(b7b2fad34efafdd4aa34f19eadf4af10) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Armor_Piercing_Arrow.prefab using Guid(b7b2fad34efafdd4aa34f19eadf4af10) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'b9e758fedf304df6cb2fc61cb94f993b') in 0.0778848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_bird_house_01.prefab
+  artifactKey: Guid(7689b2d5def66f04eb3b0905d7b65084) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Misc/rpgpp_lt_bird_house_01.prefab using Guid(7689b2d5def66f04eb3b0905d7b65084) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '5539600dffe83cf0acadbe350701fe1d') in 0.2306749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Benches/rpgpp_lt_bench_wood_03.prefab
+  artifactKey: Guid(e0880886ddcac3f489edbe99f43246ee) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Benches/rpgpp_lt_bench_wood_03.prefab using Guid(e0880886ddcac3f489edbe99f43246ee) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '1bfea4512c06f03544002921c75af4f9') in 0.108038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Hatchet.prefab
+  artifactKey: Guid(a1ecd38de694fc7428eac4dc92751536) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Hatchet.prefab using Guid(a1ecd38de694fc7428eac4dc92751536) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '6009842a80ee5a8e0de310467d4f95e9') in 0.0158264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_box_wood_01.prefab
+  artifactKey: Guid(144403e0e442d2a448335e0c845d665b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Containers/rpgpp_lt_box_wood_01.prefab using Guid(144403e0e442d2a448335e0c845d665b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'b9714288577df8121056b8390da45716') in 0.0300552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_ladder_01.prefab
+  artifactKey: Guid(7087784e228be8745af45599a5130532) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Props/Items/rpgpp_lt_ladder_01.prefab using Guid(7087784e228be8745af45599a5130532) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'da5f40a34c939619c454287d13e15402') in 0.0220253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_SpellAura_Shockwave_Ground.prefab
+  artifactKey: Guid(b64478a730dfa2341bc02911953ad4e9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_SpellAura_Shockwave_Ground.prefab using Guid(b64478a730dfa2341bc02911953ad4e9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '89b0b5e42dc3ed1de54fa0b8c3e32743') in 0.852554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Human_MageHat.prefab
+  artifactKey: Guid(2c08be953cc5e8745b01f51ae2e4c3ab) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Human_MageHat.prefab using Guid(2c08be953cc5e8745b01f51ae2e4c3ab) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '74005c0423b6d1060b96c84f0812e782') in 0.0827919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_M.prefab
+  artifactKey: Guid(bb96394e9629f20408ea23d3760ba123) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Basic Motions/Prefabs/Human_BasicMotionsDummy_M.prefab using Guid(bb96394e9629f20408ea23d3760ba123) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'cac65e43d69cda5c467fb03c18527583') in 0.2752391 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 247
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Overview.unity
+  artifactKey: Guid(b818941d93326b949a3840a1d79ea88f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Overview.unity using Guid(b818941d93326b949a3840a1d79ea88f) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter)Opening scene 'Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Overview.unity additively'
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/LocationStuff/AdditionalAssets/Scenes/SimpleNaturePack_Overview.unity'
+	Deserialize:            77.523 ms
+	Integration:            123.978 ms
+	Integration of assets:  0.016 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   201.527 ms
+ -> (artifact id: 'ec24539abfd6ed325762c28464856f37') in 0.4748558 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 316
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Fireball_Large.prefab
+  artifactKey: Guid(a482790e02aaa7949919e907d04061b0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Spellcasting Animations/Prefabs/Spells/Human_Spell_Fireball_Large.prefab using Guid(a482790e02aaa7949919e907d04061b0) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '3683e459a663b2e28c22ea05dcd7f6b8') in 0.8385716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Trees/rpgpp_lt_tree_01.prefab
+  artifactKey: Guid(ae9772ea62bbc724eb9b8ef81109f733) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/LocationStuff/MainLocationAssets/Prefabs/Nature/Vegetation/Trees/rpgpp_lt_tree_01.prefab using Guid(ae9772ea62bbc724eb9b8ef81109f733) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'cba2fe60133ab4140131b328bdd7d9df') in 0.0507274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Offset_Sword.prefab
+  artifactKey: Guid(e188a7580202ce2489a44b3c2cc48150) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Medieval Weapons (Melee + Ranged)/Prefabs/Offset_Sword.prefab using Guid(e188a7580202ce2489a44b3c2cc48150) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: 'd1091e30f8c6afcc87d788ef1a460a54') in 0.0790424 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Warhammer.prefab
+  artifactKey: Guid(b0b1d50816a46b14eb6752db3588fec9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Unity Demo Scenes/Human Melee Animations/Prefabs/Weapons/Human_Warhammer.prefab using Guid(b0b1d50816a46b14eb6752db3588fec9) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (artifact id: '3276e4edd58d56429c79b1413483be93') in 0.1138551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  1.178 seconds
+Refreshing native plugins compatible for Editor in 1.83 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.977 seconds
+Domain Reload Profiling: 3154ms
+	BeginReloadAssembly (335ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (89ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (755ms)
+		LoadAssemblies (658ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (235ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (211ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1977ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (750ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (531ms)
+			ProcessInitializeOnLoadMethodAttributes (58ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 3.34 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6218 unused Assets / (4.3 MB). Loaded Objects now: 7049.
+Memory consumption went from 159.0 MB to 154.7 MB.
+Total: 14.882200 ms (FindLiveObjects: 2.074200 ms CreateObjectMapping: 1.430200 ms MarkObjects: 8.055500 ms  DeleteObjects: 3.321000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 690.414084 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_Forward.fbx
+  artifactKey: Guid(cf78dc5ec3b949d47839771b740e655a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_Forward.fbx using Guid(cf78dc5ec3b949d47839771b740e655a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '133e40fd16c076dea1f8e51bbc1013b9') in 0.0545968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_ForwardLeft.fbx
+  artifactKey: Guid(f1c72df816110fc4394d0e781c72bc31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_ForwardLeft.fbx using Guid(f1c72df816110fc4394d0e781c72bc31) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9be02ad4a13528701fe1a176434c440e') in 0.0264214 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_Right.fbx
+  artifactKey: Guid(067a556d54da4e94b8c6cfc96e97d680) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/HumanM@Sprint01_Right.fbx using Guid(067a556d54da4e94b8c6cfc96e97d680) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5afdf6408df3aaa8eb005d3fa54d2e5c') in 0.0286521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Forward [RM].fbx
+  artifactKey: Guid(5a0e32c255e96fa4294a09f20c564818) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Forward [RM].fbx using Guid(5a0e32c255e96fa4294a09f20c564818) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '124a16ed28de181305e9769c2b9040a1') in 0.0695418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_ForwardLeft [RM].fbx
+  artifactKey: Guid(d06bf066b1472584b83fa33f98d3499e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_ForwardLeft [RM].fbx using Guid(d06bf066b1472584b83fa33f98d3499e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ed53e1010d56646d666d105e55c464d') in 0.2263454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Right [RM].fbx
+  artifactKey: Guid(87c884e7a62eba6499574e0593663ba2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Right [RM].fbx using Guid(87c884e7a62eba6499574e0593663ba2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '325e714027bb82d81a7b690ce6db3d91') in 0.0868385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  4.674 seconds
+Refreshing native plugins compatible for Editor in 2.17 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.071 seconds
+Domain Reload Profiling: 5712ms
+	BeginReloadAssembly (1149ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (1ms)
+		CreateAndSetChildDomain (91ms)
+	RebuildCommonClasses (144ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (227ms)
+	LoadAllAssembliesAndSetupDomain (3106ms)
+		LoadAssemblies (3361ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (458ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (420ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1072ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (847ms)
+			LogAssemblyErrors (17ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (18ms)
+			BeforeProcessingInitializeOnLoad (171ms)
+			ProcessInitializeOnLoadAttributes (541ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 2.14 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6217 unused Assets / (4.2 MB). Loaded Objects now: 7053.
+Memory consumption went from 158.8 MB to 154.7 MB.
+Total: 12.831700 ms (FindLiveObjects: 1.098300 ms CreateObjectMapping: 1.425200 ms MarkObjects: 7.154500 ms  DeleteObjects: 3.152300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  1.018 seconds
+Refreshing native plugins compatible for Editor in 1.87 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.813 seconds
+Domain Reload Profiling: 1829ms
+	BeginReloadAssembly (317ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (610ms)
+		LoadAssemblies (558ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (226ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (206ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (814ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (660ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (436ms)
+			ProcessInitializeOnLoadMethodAttributes (63ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 2.00 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6217 unused Assets / (4.6 MB). Loaded Objects now: 7056.
+Memory consumption went from 158.9 MB to 154.3 MB.
+Total: 107.581000 ms (FindLiveObjects: 1.333200 ms CreateObjectMapping: 1.078300 ms MarkObjects: 100.296500 ms  DeleteObjects: 4.871700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.844 seconds
+Refreshing native plugins compatible for Editor in 1.87 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.851 seconds
+Domain Reload Profiling: 1694ms
+	BeginReloadAssembly (277ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (479ms)
+		LoadAssemblies (429ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (167ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (851ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (691ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (446ms)
+			ProcessInitializeOnLoadMethodAttributes (63ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 1.95 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6217 unused Assets / (4.1 MB). Loaded Objects now: 7059.
+Memory consumption went from 158.9 MB to 154.8 MB.
+Total: 12.772800 ms (FindLiveObjects: 1.213500 ms CreateObjectMapping: 1.574900 ms MarkObjects: 6.730800 ms  DeleteObjects: 3.252600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 2408.649828 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingEnter01.fbx
+  artifactKey: Guid(2f6016e9e7e6ff247b2c268a733fe053) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingEnter01.fbx using Guid(2f6016e9e7e6ff247b2c268a733fe053) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '203819e452864d817fe9b5171120f0e0') in 0.4279332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingIdle01.fbx
+  artifactKey: Guid(e3e6bf58062e7b142a3ac6cda8eda124) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/HumanM@CastingIdle01.fbx using Guid(e3e6bf58062e7b142a3ac6cda8eda124) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57035d94a2f924e07683d48f24bb204d') in 0.0042949 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.931213 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_L - Cast.fbx
+  artifactKey: Guid(8ab57abc06f7ffd47ae8d91e99f41fa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect1H01_L - Cast.fbx using Guid(8ab57abc06f7ffd47ae8d91e99f41fa2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1a4f8c136a9fb205669777766b19bd7') in 0.212361 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01 - Cast.fbx
+  artifactKey: Guid(bc8cbcd09bf81b646b58bf68f9f55d95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01 - Cast.fbx using Guid(bc8cbcd09bf81b646b58bf68f9f55d95) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c7cfe0d6674b548b37927f476b5ae0f4') in 0.0163106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01 - Load.fbx
+  artifactKey: Guid(87be09935c99d144e869e2f4db162593) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01 - Load.fbx using Guid(87be09935c99d144e869e2f4db162593) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '924aa30310dec9b4687d7108ee3de22b') in 0.0200878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01.fbx
+  artifactKey: Guid(8f2199c73306dcc439cb3d6c3a6b920b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/CharacterStuff/AnimationsAssets/Human Animations/Animations/Male/Combat/Spellcasting/MagicAttacks/Directional/HumanM@MagicAttackDirect2H01.fbx using Guid(8f2199c73306dcc439cb3d6c3a6b920b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b4b4f0de55dd6fdeca60096062e518f6') in 0.0428495 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 119
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
